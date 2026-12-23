@@ -17,7 +17,7 @@
 
 ### :woman_technologist: About Me :
 
-I am a Python Developer <img src="https://media.giphy.com/media/Oj25fisQ3zhukVWY96/giphy.gif" width="30"> from Ukraine.
+I am a Backend Developer <img src="https://media.giphy.com/media/Oj25fisQ3zhukVWY96/giphy.gif" width="30"> from Ukraine.
 
 - :telescope: I use Python to create websites and software.
 
